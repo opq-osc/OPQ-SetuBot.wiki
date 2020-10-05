@@ -1,1 +1,1 @@
-Welcome to the IOTQQ-color_pic wiki!
+# 待补充
