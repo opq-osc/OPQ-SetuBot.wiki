@@ -6,8 +6,6 @@ http://api.yuban10703.xyz:2333/setu_v4
 
 api的代码:https://github.com/yuban10703/Pixiv_download_to_mongodb/tree/master/api
 
-数据库地址:https://github.com/laosepi/setu
-
 
 
 | 字段  | 类型          | 说明                       |
