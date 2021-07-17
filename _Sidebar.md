@@ -5,6 +5,9 @@
 * **[配置文件](https://github.com/yuban10703/OPQ-SetuBot/wiki/配置文件)**
 ## 功能
 
+* [**色图**](https://github.com/yuban10703/OPQ-SetuBot/wiki/色图)
+* [**搜图**](https://github.com/yuban10703/OPQ-SetuBot/wiki/搜图)
+* [**pixiv图片查看**](https://github.com/yuban10703/OPQ-SetuBot/wiki/pixiv图片查看)
 * [**命令部分**](https://github.com/yuban10703/OPQ-SetuBot/wiki/命令部分)
 
 ## 其他
