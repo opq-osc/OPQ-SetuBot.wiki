@@ -9,7 +9,7 @@
 * [**色图**](https://github.com/yuban10703/OPQ-SetuBot/wiki/色图)
      * [**群配置文件**](https://github.com/yuban10703/OPQ-SetuBot/wiki/群配置文件)
 * [**原神模拟抽卡**](https://github.com/yuban10703/OPQ-SetuBot/wiki/原神模拟抽卡)
-*      * [**配置文件**](https://github.com/yuban10703/OPQ-SetuBot/wiki/原神模拟抽卡配置文件)
+     * [**配置文件**](https://github.com/yuban10703/OPQ-SetuBot/wiki/原神模拟抽卡配置文件)
 * [**搜图**](https://github.com/yuban10703/OPQ-SetuBot/wiki/搜图)
 * [**pixiv图片查看**](https://github.com/yuban10703/OPQ-SetuBot/wiki/pixiv图片查看)
 * [**查看系统信息**](https://github.com/yuban10703/OPQ-SetuBot/wiki/查看系统信息)
