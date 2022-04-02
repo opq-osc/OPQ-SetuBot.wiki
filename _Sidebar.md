@@ -1,6 +1,6 @@
 ## 基本
 
-* [**首页**](https://github.com/yuban10703/OPQ-SetuBot/wiki/Home.md)
+* [**首页**](https://github.com/yuban10703/OPQ-SetuBot/wiki/Home)
 * [**食用方法**](https://github.com/yuban10703/OPQ-SetuBot/wiki/食用方法) (从这里开始)
 * [**配置文件**](https://github.com/yuban10703/OPQ-SetuBot/wiki/配置文件)
 
